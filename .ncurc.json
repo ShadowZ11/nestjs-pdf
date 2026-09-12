@@ -1,0 +1,6 @@
+{
+    "packageManager": "pnpm",
+    "dep": ["prod", "dev", "optional"],
+    "target": "minor",
+    "format": ["group", "cooldown"]
+}
