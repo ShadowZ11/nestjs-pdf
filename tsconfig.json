@@ -15,7 +15,6 @@
     "target": "ES2023",
     "sourceMap": true,
     "outDir": "./dist",
-    "rootDir": "./src",
     "incremental": false,
     "strict": true,
     "strictPropertyInitialization": false,

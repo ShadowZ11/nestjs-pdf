@@ -120,7 +120,7 @@ export class PuppeteerService {
     const abortedWhileQueued = new Promise<never>((_, reject) => {
       onQueuedAbort = () => {
         // An abort reason can be any value; callers expect the exact one they passed.
-        // eslint-disable-next-line @typescript-eslint/prefer-promise-reject-errors
+        // oxlint-disable-next-line typescript/prefer-promise-reject-errors
         if (!started) reject(signal.reason);
       };
       signal.addEventListener('abort', onQueuedAbort, { once: true });

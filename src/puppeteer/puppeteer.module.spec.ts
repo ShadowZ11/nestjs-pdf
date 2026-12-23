@@ -11,9 +11,9 @@ import { GotenbergRenderer } from '../renderers/gotenberg.renderer';
 import { PDF_RENDERER } from '../renderers/pdf-renderer.interface';
 import { PuppeteerRenderer } from '../renderers/puppeteer.renderer';
 import { BrowserService, BrowserTag } from './browser/browser.service';
+import { type PuppeteerParameters } from './puppeteer-parameters.interface';
 import { PuppeteerModule } from './puppeteer.module';
 import { PuppeteerService } from './puppeteer.service';
-import { type PuppeteerParameters } from './puppeteer-parameters.interface';
 
 const loaders = vi.hoisted(() => ({
   loadPuppeteer: vi.fn(),

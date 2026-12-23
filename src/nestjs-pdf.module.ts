@@ -1,8 +1,8 @@
 import { DynamicModule, Module, ModuleMetadata } from '@nestjs/common';
 
 import { NestjsPdfService } from './nestjs-pdf.service';
-import { PuppeteerModule } from './puppeteer/puppeteer.module';
 import { PuppeteerParameters } from './puppeteer/puppeteer-parameters.interface';
+import { PuppeteerModule } from './puppeteer/puppeteer.module';
 
 export interface PdfLibModuleAsyncOptions extends Pick<
   ModuleMetadata,

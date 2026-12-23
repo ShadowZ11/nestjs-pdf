@@ -26,7 +26,9 @@ export interface Api2PdfProviderOptions {
 }
 
 export type PdfProviderOptions =
-  PuppeteerProviderOptions | GotenbergProviderOptions | Api2PdfProviderOptions;
+  | PuppeteerProviderOptions
+  | GotenbergProviderOptions
+  | Api2PdfProviderOptions;
 
 /** A file sent to Gotenberg next to `index.html`, so the HTML can reference it by name. */
 export interface GotenbergAsset {
