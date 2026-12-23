@@ -59,4 +59,8 @@ export interface PdfOptions {
 
 /** Browser to install, as the `Browser` enum of `@puppeteer/browsers` (its values are accepted). */
 export type PdfBrowser =
-  'chrome' | 'chrome-headless-shell' | 'chromium' | 'firefox' | 'chromedriver';
+  | 'chrome'
+  | 'chrome-headless-shell'
+  | 'chromium'
+  | 'firefox'
+  | 'chromedriver';

@@ -13,7 +13,7 @@ import {
   SignaturePlacementException,
 } from '../exceptions';
 
-// eslint-disable-next-line @typescript-eslint/consistent-type-imports
+// oxlint-disable-next-line typescript/consistent-type-imports
 let pdfjsPromise: typeof import('pdfjs-dist/legacy/build/pdf.mjs') | undefined;
 
 async function loadPdfjs() {
@@ -228,6 +228,6 @@ export function __setPdfjsForTests(p: any) {
   if (process.env.NODE_ENV !== 'test') {
     throw new Error('__setPdfjsForTests is only available in test environment');
   }
-  // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment
+  // oxlint-disable-next-line typescript/no-unsafe-assignment
   pdfjsPromise = p;
 }

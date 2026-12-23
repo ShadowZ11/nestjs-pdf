@@ -55,7 +55,9 @@ function parseHexColor(color: string) {
     );
   }
   const hex =
-    match[1].length === 3 ? [...match[1]].map((c) => c + c).join('') : match[1];
+    match[1].length === 3
+      ? Array.from(match[1], (c) => c + c).join('')
+      : match[1];
   const channel = (i: number) => Number.parseInt(hex.slice(i, i + 2), 16) / 255;
   return rgb(channel(0), channel(2), channel(4));
 }

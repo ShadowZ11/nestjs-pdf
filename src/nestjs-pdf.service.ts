@@ -7,8 +7,8 @@ import {
   addWatermark,
   type WatermarkOptions,
 } from './helpers/watermark.helper';
-import { PuppeteerService } from './puppeteer/puppeteer.service';
 import { PuppeteerParameters } from './puppeteer/puppeteer-parameters.interface';
+import { PuppeteerService } from './puppeteer/puppeteer.service';
 
 @Injectable()
 export class NestjsPdfService {

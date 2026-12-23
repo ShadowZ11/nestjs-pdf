@@ -25,8 +25,8 @@ import {
   loadPuppeteer,
   loadPuppeteerBrowsers,
 } from './libs/loadPuppeteer.utils';
-import { PuppeteerService } from './puppeteer.service';
 import type { PuppeteerParameters } from './puppeteer-parameters.interface';
+import { PuppeteerService } from './puppeteer.service';
 
 export interface PuppeteerModuleAsyncOptions extends Pick<
   ModuleMetadata,
