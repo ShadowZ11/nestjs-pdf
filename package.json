@@ -79,7 +79,7 @@
     ]
   },
   "dependencies": {
-    "deepmerge-ts": "^8.0.2",
+    "deepmerge-ts": "^9.0.0",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438"
   },
